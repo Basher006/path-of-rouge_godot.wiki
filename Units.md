@@ -22,7 +22,7 @@
 ```
 "name": Отображаемое имя.
 "texture_path": Путь к спрайту (добавьте в Sprite2D).
-"components": Словарь с данными (см. [Компоненты](https://lmarena.ai/c/Components.md)).
+"components": Словарь с данными (см. [Компоненты](./Components.md)).
 Создайте в коде (например, в World.gd для спавна):
 
 ```gdscript
