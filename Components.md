@@ -42,9 +42,9 @@ func _on_turn(state: TurnManager.TurnState) -> void:
 }
 ```
 Создайте юнита: ActorFactory.create_actor("id", position) — фабрика автоматически добавит компонент.
-Best practices
-Если компонент взаимодействует с менеджерами (например, LightingManager), регистрируйте в init() и удаляйте в _notification(NOTIFICATION_PREDELETE).
-Используйте @export для конфигурируемых свойств в JSON.
-Проверяйте наличие других компонентов: actor.has_component("StatsComponent").
-Тестируйте: Добавьте к "player" и проверьте в игре.
+Best practices:
+ - Если компонент взаимодействует с менеджерами (например, LightingManager), регистрируйте в init() и удаляйте в _notification(NOTIFICATION_PREDELETE).
+ - Используйте @export для конфигурируемых свойств в JSON.
+ - Проверяйте наличие других компонентов: actor.has_component("StatsComponent").
+ - Тестируйте: Добавьте к "player" и проверьте в игре.
 См. [Юниты](./Units.md) для полного процесса.
